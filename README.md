@@ -71,10 +71,11 @@ Where to find the report:
 2. Download the `playwright-report` artifact.
 3. Open `index.html` from the extracted folder.
 
-Tip: add `FCCDCF` and `FCNEC` as repository secrets to keep consent dialogs from blocking CI runs.
-Also add `ENV` and `PROD_URL` secrets (required) so CI can resolve the target URL.
+Tip: add `FCCDCF` and `FCNEC` as repository secrets to keep consent dialogs from blocking CI runs
+Also add `PROD_URL, STAGING_URL, LOCAL_URL ` secrets so CI can resolve the target URL
+To switch targets, use `Actions - e2e - Run workflow` and pick `env` prod/staging/local
 
-Run a single spec:
+Run a single spec
 
 ```bash
 npx playwright test tests/products.spec.ts
