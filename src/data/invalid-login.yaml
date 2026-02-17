@@ -1,0 +1,4 @@
+# Invalid credentials used by negative login test
+email: invalid.user@example.com
+password: incorrect-password
+
